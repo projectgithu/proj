@@ -1,2 +1,2 @@
-# proj
+# project
 MSC Projects
